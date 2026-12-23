@@ -1,6 +1,17 @@
 # Kushal Sharma — Developer Portfolio
 
-A responsive, single-page portfolio built with React, Vite, Tailwind CSS v4, and Lucide React.
+A responsive, purpose-led portfolio built with React, Vite, Tailwind CSS v4, and Lucide React.
+
+## Highlights
+
+- Responsive navigation with active-section highlighting.
+- Persistent dark/light theme switch.
+- Resume download from the `public/` directory.
+- About section focused on engineering principles and problem-solving approach.
+- Project search and category filters.
+- Project case studies explaining the problem, contribution, engineering approach, and practical value.
+- Copy-email action, reading progress indicator, and back-to-top control.
+- Keyboard-dismissable project detail dialogs and reduced-motion support.
 
 ## Requirements
 
@@ -16,23 +27,26 @@ npm run dev
 
 Open the local URL printed by Vite (usually http://localhost:5173).
 
-## Add your resume
+## Resume
 
-Place your actual PDF at:
+The resume PDF is stored at:
 
 ```text
-public/resume.pdf
+public/Kushal Sharma - .NET Full Stack Developer Resume.pdf
 ```
 
-The hero's **Download Resume** link is already configured to use `/resume.pdf`. Until you add the file, the link will not have a real PDF to download.
+The hero's **Download Resume** link points to this file. Keep the filename in `src/data/portfolioData.js` in sync if you replace it.
 
-## Update personal details
+## Update portfolio content
 
-Edit `src/data/portfolioData.js` to update contact details, professional summary, skills, experience, projects, and education.
+Edit `src/data/portfolioData.js` to update profile details, summary, skills, experience, projects, and education.
+
+Project case-study copy is written to describe the purpose and contribution without inventing performance metrics or unverified business outcomes. Review every statement for accuracy before publishing.
 
 ## Build for production
 
 ```bash
+npm install
 npm run build
 npm run preview
 ```
@@ -41,9 +55,11 @@ The production site is generated in `dist/`.
 
 ## Deployment
 
-Deploy the `dist/` directory to any static hosting provider that supports Vite builds, such as Netlify, Vercel, or GitHub Pages. Configure the build command as `npm run build` and output directory as `dist`.
+For Vercel:
+- Framework preset: Vite
+- Root directory: `./`
+- Build command: `npm run build`
+- Output directory: `dist`
+- Install command: `npm install`
 
-Before publishing:
-- Replace `https://your-domain.example` in `index.html` with your real portfolio URL.
-- Add `public/resume.pdf`.
-- Confirm that the dates and experience details are accurate.
+Commit and push the updated source to the existing GitHub repository, then redeploy the Vercel project connected to that repository.

@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <p>© 2026 {profile.name} — {profile.role}</p>
-        <div><span>Built with clean code.</span><a href="#top" aria-label="Back to top"><ArrowUp size={15} /></a></div>
+        <div><span>Built with clean code.</span></div>
       </div>
     </footer>
   );
